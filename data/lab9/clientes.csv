@@ -1,0 +1,478 @@
+cliente_id,nome,tipo,ilha,data_registo
+C0001,Bar Coladeira,HORECA,Santiago,2022-11-08
+C0002,Quiosque Coladeira,Retalho,São Vicente,2021-03-26
+C0003,Hotel Atlântico,HORECA,São Vicente,2022-11-21
+C0004,Minimercado Assomada,Retalho,Sal,2022-07-17
+C0005,Hotel Ilhéu,HORECA,Santo Antão,2023-07-01
+C0006,Quiosque Calheta,Retalho,Santiago,2023-08-10
+C0007,Centro de Saúde Praia,Institucional,Santiago,2023-08-19
+C0008,Centro de Saúde Espargos,Institucional,Santo Antão,2022-06-14
+C0009,Hotel Cova,HORECA,Santiago,2021-08-26
+C0010,Hotel Mindelo,HORECA,São Vicente,2021-02-02
+C0011,Restaurante Tabanka,HORECA,Santiago,2021-07-24
+C0012,Minimercado Tarrafal,Retalho,São Vicente,2023-10-12
+C0013,Bar Pontinha,HORECA,São Vicente,2021-02-16
+C0014,Minimercado Tabanka,Retalho,Sal,2022-11-28
+C0015,Hotel Farol,HORECA,Sal,2022-08-23
+C0016,Pastelaria Atlântico,HORECA,Santiago,2021-10-04
+C0017,Bar Tabanka,HORECA,Santiago,2022-02-02
+C0018,Loja Atlântico,Retalho,Boa Vista,2021-03-23
+C0019,Hotel Cova 14,HORECA,Sal,2023-09-16
+C0020,Minimercado Morna,Retalho,São Vicente,2023-09-20
+C0021,Pastelaria Santa Maria,HORECA,Santiago,2022-09-15
+C0022,Quiosque Baía,Retalho,Santiago,2021-11-09
+C0023,Pensão Calheta,HORECA,Santiago,2021-12-27
+C0024,Escola Cova,Institucional,Santiago,2022-12-29
+C0025,Pastelaria Morna,HORECA,Santiago,2023-10-13
+C0026,Pensão Ilhéu,HORECA,São Vicente,2021-01-08
+C0027,Hotel Sal Rei,HORECA,São Vicente,2023-02-03
+C0028,Armazém Ponta do Sol,Grossista,Santiago,2023-04-05
+C0029,Armazém Pontinha,Grossista,Sal,2021-08-28
+C0030,Minimercado Achada,Retalho,Santiago,2021-10-27
+C0031,Mercearia Assomada,Retalho,Santiago,2021-12-27
+C0032,Lar Cachupa,Institucional,Santiago,2022-10-10
+C0033,Escola São Filipe,Institucional,Santo Antão,2022-09-14
+C0034,Bar Praia,HORECA,São Vicente,2023-08-01
+C0035,Mercearia Atlântico,Retalho,Santiago,2021-01-05
+C0036,Minimercado Sodade,Retalho,Fogo,2023-05-10
+C0037,Mercearia Ilhéu,Retalho,Boa Vista,2023-06-21
+C0038,Lar Tarrafal,Institucional,Santiago,2022-06-28
+C0039,Quiosque Batuque,Retalho,São Vicente,2021-07-13
+C0040,Restaurante Achada,HORECA,São Vicente,2023-11-14
+C0041,Escola Morna,Institucional,São Vicente,2021-05-25
+C0042,Mercearia Pontinha,Retalho,Boa Vista,2023-09-24
+C0043,Comercial Baía,Grossista,Santiago,2022-09-28
+C0044,Hotel Coladeira,HORECA,Santiago,2022-05-12
+C0045,Comercial Achada,Grossista,Santiago,2021-11-30
+C0046,Hotel Espargos,HORECA,São Vicente,2021-04-18
+C0047,Armazém Praia,Grossista,São Vicente,2022-03-28
+C0048,Centro de Saúde Praia 69,Institucional,Santo Antão,2022-08-16
+C0049,Minimercado Calheta,Retalho,Santiago,2023-09-21
+C0050,Loja Farol,Retalho,Santo Antão,2023-09-22
+C0051,Minimercado Santa Maria,Retalho,Santo Antão,2023-10-28
+C0052,Câmara Municipal Pedra Badejo,Institucional,Santo Antão,2021-11-05
+C0053,Minimercado Cova,Retalho,Santo Antão,2023-04-30
+C0054,Armazém Batuque,Grossista,São Vicente,2021-07-01
+C0055,Restaurante Cachupa,HORECA,São Vicente,2021-12-19
+C0056,Loja Batuque,Retalho,Santiago,2023-04-20
+C0057,Armazém Ribeira Grande,Grossista,Santiago,2021-06-20
+C0058,Mercearia Sal Rei,Retalho,Fogo,2023-07-26
+C0059,Restaurante São Filipe,HORECA,Sal,2023-12-04
+C0060,Lar Pedra Badejo,Institucional,Santiago,2022-10-14
+C0061,Minimercado Porto Novo,Retalho,Santiago,2021-08-19
+C0062,Pensão Ponta do Sol,HORECA,São Vicente,2023-03-28
+C0063,Mercearia Plateau,Retalho,Sal,2023-08-06
+C0064,Câmara Municipal Funaná,Institucional,Santo Antão,2023-02-20
+C0065,Loja Calheta,Retalho,Santiago,2022-10-30
+C0066,Minimercado Atlântico,Retalho,Santiago,2021-03-06
+C0067,Minimercado Sodade 51,Retalho,Santiago,2021-01-31
+C0068,Mercearia Sal Rei 5,Retalho,Santiago,2022-10-04
+C0069,Armazém Tarrafal,Grossista,São Vicente,2022-05-16
+C0070,Minimercado Assomada 97,Retalho,Santiago,2021-04-06
+C0071,Hotel Praia,HORECA,Santiago,2023-04-25
+C0072,Centro de Saúde Tabanka,Institucional,Boa Vista,2023-05-10
+C0073,Loja Monte Verde,Retalho,Boa Vista,2022-03-20
+C0074,Bar Chã,HORECA,São Vicente,2021-01-24
+C0075,Mercearia Mindelo,Retalho,Santiago,2023-09-16
+C0076,Distribuidora Sodade,Grossista,Sal,2023-05-23
+C0077,Pensão Cachupa,HORECA,Santiago,2023-05-18
+C0078,Hotel Pontinha,HORECA,Boa Vista,2023-01-06
+C0079,Pensão Baía,HORECA,Sal,2023-03-10
+C0080,Loja Pontinha,Retalho,Santiago,2021-03-24
+C0081,Quiosque Batuque 58,Retalho,Sal,2023-09-04
+C0082,Lar Sal Rei,Institucional,Sal,2023-10-03
+C0083,Loja Mindelo,Retalho,Boa Vista,2022-05-05
+C0084,Hotel Assomada,HORECA,Santiago,2021-09-06
+C0085,Mercearia Calheta,Retalho,Santiago,2021-11-01
+C0086,Comercial Ponta do Sol,Grossista,Boa Vista,2021-05-21
+C0087,Centro de Saúde Porto Novo,Institucional,Fogo,2023-06-19
+C0088,Minimercado Chã,Retalho,Fogo,2023-10-01
+C0089,Escola Cova 68,Institucional,Sal,2022-07-28
+C0090,Mercearia Assomada 19,Retalho,Santiago,2023-12-16
+C0091,Loja Chã,Retalho,Santiago,2022-10-04
+C0092,Lar Atlântico,Institucional,Boa Vista,2023-06-05
+C0093,Pastelaria Espargos,HORECA,Santiago,2021-10-28
+C0094,Mercearia Cachupa,Retalho,Santiago,2021-03-30
+C0095,Pastelaria Ponta do Sol,HORECA,São Vicente,2023-03-29
+C0096,Quiosque Ilhéu,Retalho,Fogo,2023-05-19
+C0097,Loja Baía,Retalho,Santiago,2022-03-20
+C0098,Quiosque Sal Rei,Retalho,São Vicente,2023-04-27
+C0099,Bar Monte Verde,HORECA,São Vicente,2021-08-11
+C0100,Quiosque Chã,Retalho,Santiago,2023-02-13
+C0101,Pensão Achada,HORECA,Santiago,2023-07-05
+C0102,Bar Cova,HORECA,São Vicente,2022-03-12
+C0103,Bar Espargos,HORECA,Santo Antão,2023-01-05
+C0104,Restaurante Cova,HORECA,Santiago,2023-09-30
+C0105,Quiosque Ilhéu 4,Retalho,Sal,2022-12-25
+C0106,Pastelaria Monte Verde,HORECA,Santo Antão,2022-08-19
+C0107,Câmara Municipal Coladeira,Institucional,Boa Vista,2023-04-03
+C0108,Centro de Saúde Cachupa,Institucional,São Vicente,2021-03-31
+C0109,Loja Funaná,Retalho,Sal,2022-11-29
+C0110,Hotel Coladeira 69,HORECA,Santiago,2022-03-31
+C0111,Minimercado Plateau,Retalho,Boa Vista,2023-01-04
+C0112,Minimercado Tarrafal 72,Retalho,Sal,2021-06-08
+C0113,Mercearia Tarrafal,Retalho,Santiago,2023-06-23
+C0114,Bar Monte Verde 95,HORECA,Santiago,2023-01-28
+C0115,Lar Praia,Institucional,Santiago,2022-11-10
+C0116,Armazém São Filipe,Grossista,Fogo,2023-07-05
+C0117,Armazém Cova,Grossista,São Vicente,2021-06-17
+C0118,Quiosque Ribeira Grande,Retalho,São Vicente,2023-11-06
+C0119,Minimercado Achada 52,Retalho,São Vicente,2021-02-25
+C0120,Escola Pontinha,Institucional,São Vicente,2023-04-02
+C0121,Loja São Filipe,Retalho,Boa Vista,2022-09-07
+C0122,Minimercado Pontinha,Retalho,Sal,2022-06-13
+C0123,Quiosque Espargos,Retalho,São Vicente,2023-07-15
+C0124,Minimercado Ilhéu,Retalho,Santo Antão,2021-07-27
+C0125,Pensão Santa Maria,HORECA,Santiago,2022-07-07
+C0126,Minimercado Ponta do Sol,Retalho,Santo Antão,2022-09-06
+C0127,Armazém Tabanka,Grossista,Boa Vista,2022-02-25
+C0128,Quiosque Pedra Badejo,Retalho,Sal,2021-08-16
+C0129,Comercial Monte Verde,Grossista,Santiago,2022-03-01
+C0130,Pensão Pontinha,HORECA,Fogo,2023-12-24
+C0131,Lar Espargos,Institucional,Fogo,2021-12-08
+C0132,Centro de Saúde Pedra Badejo,Institucional,Santiago,2022-03-09
+C0133,Restaurante Baía,HORECA,Santiago,2023-05-27
+C0134,Centro de Saúde Tarrafal,Institucional,Santiago,2021-05-07
+C0135,Pastelaria Pedra Badejo,HORECA,São Vicente,2021-02-25
+C0136,Loja Atlântico 94,Retalho,Santiago,2023-08-25
+C0137,Centro de Saúde São Filipe,Institucional,Santiago,2023-12-16
+C0138,Hotel Monte Verde,HORECA,Fogo,2021-03-08
+C0139,Pensão Atlântico,HORECA,São Vicente,2022-09-28
+C0140,Loja Morna,Retalho,Santiago,2021-03-11
+C0141,Mercearia Cova,Retalho,Santiago,2021-12-06
+C0142,Centro de Saúde Tarrafal 5,Institucional,Santo Antão,2023-03-05
+C0143,Loja Monte Verde 31,Retalho,São Vicente,2023-12-17
+C0144,Centro de Saúde Coladeira,Institucional,Santiago,2023-03-06
+C0145,Restaurante Atlântico,HORECA,Santiago,2023-10-30
+C0146,Loja Pedra Badejo,Retalho,Santiago,2023-03-26
+C0147,Comercial Coladeira,Grossista,São Vicente,2023-05-31
+C0148,Restaurante Farol,HORECA,Sal,2022-11-03
+C0149,Restaurante Calheta,HORECA,Santiago,2023-07-01
+C0150,Bar Ribeira Grande,HORECA,São Vicente,2021-08-28
+C0151,Mercearia Sodade,Retalho,Boa Vista,2023-03-07
+C0152,Pensão Cova,HORECA,São Vicente,2021-09-07
+C0153,Quiosque Cachupa,Retalho,São Vicente,2022-09-28
+C0154,Loja Tabanka,Retalho,Fogo,2022-02-20
+C0155,Armazém Ilhéu,Grossista,Sal,2023-05-10
+C0156,Quiosque Porto Novo,Retalho,Sal,2023-04-16
+C0157,Lar Sal Rei 52,Institucional,Santiago,2022-02-07
+C0158,Centro de Saúde Funaná,Institucional,Santiago,2021-10-26
+C0159,Lar Sal Rei 14,Institucional,Boa Vista,2023-01-03
+C0160,Mercearia Baía,Retalho,Santiago,2022-04-26
+C0161,Hotel Monte Verde 53,HORECA,Boa Vista,2022-10-08
+C0162,Loja Ponta do Sol,Retalho,Fogo,2022-05-15
+C0163,Quiosque Coladeira 68,Retalho,Santiago,2021-09-29
+C0164,Mercearia Batuque,Retalho,Santiago,2022-04-27
+C0165,Minimercado Tarrafal 74,Retalho,Santiago,2023-09-20
+C0166,Bar Ponta do Sol,HORECA,São Vicente,2021-08-04
+C0167,Loja Mindelo 64,Retalho,Sal,2021-10-22
+C0168,Pensão Plateau,HORECA,Santiago,2021-02-03
+C0169,Quiosque Coladeira 98,Retalho,Santiago,2023-11-06
+C0170,Loja Coladeira,Retalho,São Vicente,2023-11-22
+C0171,Minimercado Monte Verde,Retalho,Boa Vista,2021-04-07
+C0172,Lar Tarrafal 38,Institucional,Boa Vista,2021-08-30
+C0173,Quiosque Tabanka,Retalho,Santo Antão,2023-04-08
+C0174,Restaurante Ilhéu,HORECA,Santiago,2022-07-16
+C0175,Centro de Saúde Espargos 19,Institucional,Boa Vista,2021-12-24
+C0176,Distribuidora Morna,Grossista,Santiago,2021-07-29
+C0177,Câmara Municipal Pontinha,Institucional,Santiago,2021-12-09
+C0178,Loja Chã 10,Retalho,São Vicente,2022-12-01
+C0179,Restaurante Tarrafal,HORECA,Santiago,2023-09-21
+C0180,Lar Espargos 93,Institucional,Santiago,2021-09-29
+C0181,Câmara Municipal Monte Verde,Institucional,Boa Vista,2023-05-20
+C0182,Pastelaria Baía,HORECA,Santiago,2022-06-07
+C0183,Quiosque Santa Maria,Retalho,Boa Vista,2022-05-03
+C0184,Pastelaria Cachupa,HORECA,Sal,2021-06-02
+C0185,Bar Batuque,HORECA,Santiago,2023-11-19
+C0186,Centro de Saúde Morna,Institucional,Santiago,2022-12-20
+C0187,Loja Ilhéu,Retalho,Santiago,2023-08-17
+C0188,Minimercado Baía,Retalho,Sal,2022-12-12
+C0189,Escola Porto Novo,Institucional,Fogo,2022-03-14
+C0190,Minimercado Ribeira Grande,Retalho,Santiago,2022-09-11
+C0191,Mercearia Praia,Retalho,Santo Antão,2021-02-01
+C0192,Minimercado Pedra Badejo,Retalho,Santiago,2022-12-15
+C0193,Loja Chã 83,Retalho,Santiago,2023-03-25
+C0194,Pensão São Filipe,HORECA,Santiago,2022-12-19
+C0195,Escola Calheta,Institucional,Boa Vista,2021-05-10
+C0196,Câmara Municipal Assomada,Institucional,São Vicente,2022-05-19
+C0197,Pensão Chã,HORECA,Santiago,2021-05-30
+C0198,Quiosque Tarrafal,Retalho,São Vicente,2023-09-01
+C0199,Loja Santa Maria,Retalho,Sal,2022-07-15
+C0200,Pastelaria Batuque,HORECA,Fogo,2022-05-03
+C0201,Mercearia Sodade 68,Retalho,Sal,2023-06-01
+C0202,Lar Santa Maria,Institucional,Santiago,2022-09-07
+C0203,Restaurante Chã,HORECA,Fogo,2021-01-14
+C0204,Pensão Farol,HORECA,Santiago,2023-06-13
+C0205,Hotel Mindelo 2,HORECA,Santiago,2023-03-28
+C0206,Escola Calheta 44,Institucional,Santiago,2022-08-15
+C0207,Bar Cachupa,HORECA,Santiago,2022-10-18
+C0208,Loja Coladeira 8,Retalho,Santo Antão,2023-04-07
+C0209,Quiosque Espargos 21,Retalho,Santiago,2021-11-15
+C0210,Hotel Farol 63,HORECA,Boa Vista,2021-04-01
+C0211,Bar Ribeira Grande 4,HORECA,Santiago,2023-04-16
+C0212,Lar Pontinha,Institucional,Santiago,2022-01-23
+C0213,Pastelaria São Filipe,HORECA,Santiago,2022-10-11
+C0214,Lar Cova,Institucional,Sal,2023-05-19
+C0215,Minimercado Achada 35,Retalho,São Vicente,2021-01-14
+C0216,Mercearia Chã,Retalho,Sal,2023-01-26
+C0217,Pastelaria Chã,HORECA,Santiago,2022-08-08
+C0218,Hotel São Filipe,HORECA,Santo Antão,2022-06-25
+C0219,Quiosque Ponta do Sol,Retalho,Santo Antão,2023-02-24
+C0220,Quiosque Atlântico,Retalho,Santo Antão,2023-05-15
+C0221,Hotel Calheta,HORECA,São Vicente,2022-11-25
+C0222,Loja Ribeira Grande,Retalho,Fogo,2021-10-19
+C0223,Lar Coladeira,Institucional,Sal,2023-09-17
+C0224,Loja Espargos,Retalho,Santiago,2022-03-10
+C0225,Quiosque São Filipe,Retalho,Sal,2023-05-03
+C0226,Câmara Municipal Farol,Institucional,Santiago,2023-01-16
+C0227,Quiosque Calheta 97,Retalho,São Vicente,2021-01-28
+C0228,Loja Mindelo 15,Retalho,Santiago,2021-02-19
+C0229,Pastelaria Achada,HORECA,Santo Antão,2023-12-08
+C0230,Hotel Tabanka,HORECA,São Vicente,2022-10-21
+C0231,Hotel Monte Verde 72,HORECA,Sal,2022-03-01
+C0232,Hotel Ilhéu 16,HORECA,Santiago,2022-08-06
+C0233,Quiosque Coladeira 59,Retalho,São Vicente,2023-03-24
+C0234,Mercearia Baía 30,Retalho,Santo Antão,2022-02-11
+C0235,Distribuidora Atlântico,Grossista,Santiago,2022-03-02
+C0236,Restaurante Farol 70,HORECA,Santiago,2021-07-11
+C0237,Armazém Cachupa,Grossista,Santiago,2022-02-21
+C0238,Pensão Funaná,HORECA,São Vicente,2023-10-23
+C0239,Centro de Saúde Achada,Institucional,Santiago,2022-12-26
+C0240,Quiosque Morna,Retalho,Santiago,2023-08-24
+C0241,Loja Farol 94,Retalho,São Vicente,2022-07-22
+C0242,Pensão Tarrafal,HORECA,Santiago,2021-03-09
+C0243,Pastelaria Pedra Badejo 93,HORECA,Santiago,2023-08-24
+C0244,Loja Farol 85,Retalho,Santiago,2023-04-10
+C0245,Quiosque Ribeira Grande 40,Retalho,Santiago,2023-02-27
+C0246,Comercial Funaná,Grossista,Santo Antão,2021-06-03
+C0247,Bar Tarrafal,HORECA,Santiago,2023-04-25
+C0248,Loja Porto Novo,Retalho,São Vicente,2021-06-27
+C0249,Mercearia Ponta do Sol,Retalho,Boa Vista,2023-04-21
+C0250,Escola Ponta do Sol,Institucional,Fogo,2022-01-17
+C0251,Quiosque Morna 12,Retalho,Boa Vista,2021-08-31
+C0252,Minimercado Ponta do Sol 20,Retalho,Sal,2021-09-25
+C0253,Pensão Pedra Badejo,HORECA,São Vicente,2023-06-13
+C0254,Quiosque Porto Novo 64,Retalho,Santo Antão,2022-08-12
+C0255,Minimercado Pedra Badejo 16,Retalho,Santiago,2022-03-31
+C0256,Quiosque Farol,Retalho,Boa Vista,2021-05-02
+C0257,Minimercado Ilhéu 62,Retalho,Santiago,2021-01-13
+C0258,Mercearia Santa Maria,Retalho,Sal,2023-09-27
+C0259,Minimercado Pedra Badejo 72,Retalho,Sal,2021-02-18
+C0260,Escola Atlântico,Institucional,Santiago,2022-03-11
+C0261,Comercial Ponta do Sol 49,Grossista,Santiago,2022-02-17
+C0262,Loja Espargos 24,Retalho,Santiago,2021-03-13
+C0263,Minimercado Assomada 22,Retalho,Sal,2022-03-16
+C0264,Loja Plateau,Retalho,Sal,2023-04-22
+C0265,Centro de Saúde Monte Verde,Institucional,Santo Antão,2022-09-24
+C0266,Lar Sodade,Institucional,Santo Antão,2023-12-09
+C0267,Restaurante Batuque,HORECA,Santiago,2023-01-03
+C0268,Lar Tabanka,Institucional,Sal,2023-12-22
+C0269,Mercearia Atlântico 89,Retalho,Santiago,2023-07-10
+C0270,Câmara Municipal Cachupa,Institucional,Santiago,2023-05-29
+C0271,Lar Monte Verde,Institucional,Sal,2021-07-20
+C0272,Escola Ribeira Grande,Institucional,Santo Antão,2021-02-04
+C0273,Mercearia Funaná,Retalho,Fogo,2021-10-28
+C0274,Mercearia Achada,Retalho,Santiago,2022-08-12
+C0275,Loja Ilhéu 51,Retalho,Santiago,2022-10-01
+C0276,Loja Espargos 28,Retalho,Santiago,2023-01-29
+C0277,Mercearia Praia 68,Retalho,São Vicente,2023-05-11
+C0278,Bar Calheta,HORECA,Santiago,2021-09-15
+C0279,Restaurante Tarrafal 25,HORECA,Santiago,2022-03-17
+C0280,Pensão Ilhéu 9,HORECA,Santiago,2022-01-31
+C0281,Distribuidora Ilhéu,Grossista,São Vicente,2022-07-17
+C0282,Pastelaria Pontinha,HORECA,Sal,2023-07-27
+C0283,Escola Mindelo,Institucional,Fogo,2023-06-17
+C0284,Mercearia Cova 95,Retalho,Santiago,2021-05-19
+C0285,Quiosque Santa Maria 35,Retalho,Sal,2022-02-06
+C0286,Quiosque Cachupa 29,Retalho,São Vicente,2022-05-07
+C0287,Mercearia Espargos,Retalho,Santiago,2023-09-22
+C0288,Quiosque Cova,Retalho,Sal,2021-01-11
+C0289,Armazém Coladeira,Grossista,Santiago,2022-11-19
+C0290,Mercearia Tabanka,Retalho,Fogo,2021-03-01
+C0291,Minimercado Espargos,Retalho,Sal,2021-08-23
+C0292,Quiosque Farol 93,Retalho,Boa Vista,2023-01-03
+C0293,Minimercado Funaná,Retalho,Santiago,2023-11-24
+C0294,Minimercado Morna 29,Retalho,Santiago,2021-06-18
+C0295,Bar Coladeira 85,HORECA,São Vicente,2022-07-15
+C0296,Mercearia Cachupa 20,Retalho,Santiago,2021-01-19
+C0297,Centro de Saúde Ilhéu,Institucional,Santiago,2021-02-25
+C0298,Minimercado Cachupa,Retalho,São Vicente,2021-04-08
+C0299,Lar Morna,Institucional,Santo Antão,2023-01-02
+C0300,Escola Cova 33,Institucional,Fogo,2021-02-03
+C0301,Loja Coladeira 91,Retalho,Santiago,2021-04-02
+C0302,Pastelaria Funaná,HORECA,Santiago,2023-12-11
+C0303,Bar São Filipe,HORECA,Santiago,2021-04-29
+C0304,Escola Atlântico 55,Institucional,Santo Antão,2022-11-28
+C0305,Mercearia Chã 23,Retalho,São Vicente,2022-12-13
+C0306,Quiosque Sal Rei 81,Retalho,Santiago,2021-07-29
+C0307,Câmara Municipal Espargos,Institucional,São Vicente,2021-09-26
+C0308,Pensão Calheta 55,HORECA,Sal,2023-06-12
+C0309,Mercearia São Filipe,Retalho,Santiago,2023-05-22
+C0310,Restaurante Batuque 75,HORECA,Santiago,2023-10-24
+C0311,Minimercado Espargos 95,Retalho,Santiago,2021-08-24
+C0312,Mercearia São Filipe 10,Retalho,Boa Vista,2023-11-12
+C0313,Armazém Tabanka 18,Grossista,Santiago,2022-05-08
+C0314,Centro de Saúde Tarrafal 61,Institucional,Santiago,2022-04-13
+C0315,Pastelaria Achada 89,HORECA,São Vicente,2022-09-10
+C0316,Armazém Ponta do Sol 49,Grossista,Boa Vista,2023-07-13
+C0317,Pastelaria Ponta do Sol 92,HORECA,Santiago,2021-02-09
+C0318,Mercearia Ilhéu 3,Retalho,São Vicente,2021-09-07
+C0319,Minimercado Farol,Retalho,Santiago,2022-10-12
+C0320,Comercial Sodade,Grossista,Sal,2021-06-12
+C0321,Pastelaria Funaná 93,HORECA,Fogo,2023-10-19
+C0322,Mercearia Praia 71,Retalho,Santiago,2021-09-02
+C0323,Minimercado Funaná 90,Retalho,Santiago,2021-12-21
+C0324,Hotel Cova 13,HORECA,Boa Vista,2023-01-11
+C0325,Quiosque Assomada,Retalho,Fogo,2023-06-06
+C0326,Câmara Municipal Ponta do Sol,Institucional,Fogo,2022-03-24
+C0327,Comercial Praia,Grossista,Santiago,2021-01-24
+C0328,Bar Santa Maria,HORECA,Sal,2022-06-27
+C0329,Hotel Assomada 73,HORECA,Santiago,2022-02-26
+C0330,Minimercado Praia,Retalho,Boa Vista,2022-12-06
+C0331,Câmara Municipal Assomada 19,Institucional,Santiago,2022-03-14
+C0332,Mercearia Porto Novo,Retalho,Sal,2021-11-03
+C0333,Quiosque Tabanka 18,Retalho,Santiago,2021-08-09
+C0334,Pastelaria Batuque 79,HORECA,Sal,2021-04-14
+C0335,Restaurante Cachupa 83,HORECA,Sal,2021-07-14
+C0336,Mercearia Funaná 25,Retalho,Santiago,2023-02-01
+C0337,Armazém Chã,Grossista,São Vicente,2023-12-08
+C0338,Hotel Cachupa,HORECA,São Vicente,2021-11-25
+C0339,Bar Assomada,HORECA,Sal,2023-04-09
+C0340,Hotel Chã,HORECA,Fogo,2023-01-15
+C0341,Escola Batuque,Institucional,Santiago,2023-02-18
+C0342,Loja Cova,Retalho,São Vicente,2023-06-20
+C0343,Loja Mindelo 41,Retalho,Fogo,2023-03-18
+C0344,Loja Cachupa,Retalho,Santiago,2022-11-20
+C0345,Mercearia Espargos 77,Retalho,Santiago,2021-07-16
+C0346,Escola Calheta 15,Institucional,São Vicente,2023-06-13
+C0347,Câmara Municipal Mindelo,Institucional,Boa Vista,2021-03-16
+C0348,Centro de Saúde Cachupa 68,Institucional,Santo Antão,2022-02-01
+C0349,Distribuidora Sodade 69,Grossista,Boa Vista,2021-10-19
+C0350,Câmara Municipal Atlântico,Institucional,Santo Antão,2021-11-25
+C0351,Hotel Tarrafal,HORECA,Santo Antão,2021-12-17
+C0352,Loja Funaná 86,Retalho,Santo Antão,2022-09-04
+C0353,Armazém Assomada,Grossista,Santiago,2022-05-13
+C0354,Hotel Batuque,HORECA,Santiago,2021-07-31
+C0355,Comercial Porto Novo,Grossista,Fogo,2022-10-22
+C0356,Mercearia Chã 16,Retalho,Santiago,2022-11-19
+C0357,Pastelaria Ponta do Sol 77,HORECA,Sal,2022-09-29
+C0358,Minimercado Sodade 98,Retalho,Santo Antão,2021-12-16
+C0359,Mercearia Ribeira Grande,Retalho,Santiago,2023-12-23
+C0360,Mercearia Batuque 12,Retalho,Santiago,2023-12-15
+C0361,Hotel Ribeira Grande,HORECA,São Vicente,2022-10-21
+C0362,Pensão Praia,HORECA,Sal,2021-12-21
+C0363,Loja Praia,Retalho,São Vicente,2021-11-14
+C0364,Hotel São Filipe 62,HORECA,Santiago,2021-01-14
+C0365,Comercial Santa Maria,Grossista,Santiago,2022-03-10
+C0366,Minimercado Mindelo,Retalho,Boa Vista,2022-01-20
+C0367,Minimercado Sodade 95,Retalho,Santiago,2022-02-07
+C0368,Minimercado Tarrafal 80,Retalho,Santiago,2023-01-22
+C0369,Pastelaria Batuque 34,HORECA,Santiago,2022-03-30
+C0370,Bar Monte Verde 73,HORECA,Santo Antão,2023-08-16
+C0371,Minimercado Cova 5,Retalho,Santiago,2022-11-01
+C0372,Loja Ponta do Sol 44,Retalho,Fogo,2021-10-17
+C0373,Mercearia Funaná 60,Retalho,São Vicente,2023-01-15
+C0374,Centro de Saúde Farol,Institucional,São Vicente,2021-07-16
+C0375,Minimercado Batuque,Retalho,Santo Antão,2022-05-14
+C0376,Distribuidora Tabanka,Grossista,Santiago,2022-07-20
+C0377,Bar Cova 3,HORECA,Boa Vista,2023-03-16
+C0378,Minimercado Tabanka 60,Retalho,São Vicente,2022-09-16
+C0379,Pensão Espargos,HORECA,Santiago,2022-03-09
+C0380,Loja Ponta do Sol 23,Retalho,Santiago,2023-01-03
+C0381,Loja Tarrafal,Retalho,São Vicente,2022-03-12
+C0382,Pastelaria Sal Rei,HORECA,Boa Vista,2021-04-03
+C0383,Pensão Espargos 80,HORECA,Boa Vista,2023-11-10
+C0384,Armazém Batuque 66,Grossista,Santiago,2021-08-07
+C0385,Pensão Achada 91,HORECA,Santo Antão,2021-05-05
+C0386,Minimercado Cova 44,Retalho,São Vicente,2023-07-08
+C0387,Pensão Atlântico 43,HORECA,Fogo,2023-03-10
+C0388,Escola Atlântico 14,Institucional,Boa Vista,2022-07-02
+C0389,Hotel Tabanka 2,HORECA,Santo Antão,2022-10-12
+C0390,Mercearia Assomada 18,Retalho,Santiago,2023-03-31
+C0391,Mercearia Ilhéu 21,Retalho,Santo Antão,2023-01-21
+C0392,Loja Atlântico 24,Retalho,Santiago,2021-01-26
+C0393,Mercearia Tabanka 22,Retalho,Boa Vista,2021-10-01
+C0394,Mercearia Sodade 72,Retalho,Santiago,2023-12-03
+C0395,Minimercado Baía 42,Retalho,Fogo,2022-07-04
+C0396,Centro de Saúde Espargos 78,Institucional,São Vicente,2022-04-28
+C0397,Quiosque Espargos 84,Retalho,Santiago,2022-12-28
+C0398,Câmara Municipal Ribeira Grande,Institucional,Santiago,2023-10-23
+C0399,Quiosque Sal Rei 77,Retalho,Santiago,2022-07-04
+C0400,Hotel Achada,HORECA,Santo Antão,2021-04-19
+C0401,Loja Chã 33,Retalho,Santiago,2022-11-21
+C0402,Lar Funaná,Institucional,São Vicente,2022-02-23
+C0403,Mercearia Assomada 49,Retalho,Santiago,2022-04-30
+C0404,Pensão Calheta 76,HORECA,Santiago,2022-09-20
+C0405,Quiosque Tabanka 57,Retalho,Boa Vista,2021-12-03
+C0406,Bar Mindelo,HORECA,São Vicente,2021-02-16
+C0407,Restaurante Cova 46,HORECA,Santiago,2021-07-18
+C0408,Loja Atlântico 33,Retalho,Santiago,2022-07-30
+C0409,Loja Assomada,Retalho,Santiago,2023-05-25
+C0410,Hotel Cachupa 63,HORECA,Boa Vista,2022-11-23
+C0411,Bar Calheta 66,HORECA,Santiago,2022-02-25
+C0412,Hotel Porto Novo,HORECA,Santiago,2023-10-30
+C0413,Quiosque Pedra Badejo 27,Retalho,São Vicente,2022-12-04
+C0414,Bar Santa Maria 95,HORECA,Fogo,2023-07-20
+C0415,Pensão Coladeira,HORECA,Sal,2022-02-16
+C0416,Centro de Saúde Pontinha,Institucional,Boa Vista,2021-07-15
+C0417,Mercearia Ponta do Sol 3,Retalho,Fogo,2021-04-17
+C0418,Minimercado Ribeira Grande 74,Retalho,Santiago,2022-10-18
+C0419,Minimercado Coladeira,Retalho,Santiago,2021-11-05
+C0420,Loja Baía 86,Retalho,Santiago,2021-09-27
+C0421,Comercial Sodade 95,Grossista,Boa Vista,2021-05-20
+C0422,Minimercado Ilhéu 76,Retalho,Santiago,2023-07-24
+C0423,Mercearia Ilhéu 45,Retalho,Sal,2023-11-10
+C0424,Mercearia Achada 67,Retalho,Sal,2021-05-19
+C0425,Pensão Espargos 49,HORECA,São Vicente,2022-10-02
+C0426,Bar Espargos 28,HORECA,Sal,2021-01-02
+C0427,Lar Mindelo,Institucional,Santiago,2023-02-26
+C0428,Pensão Farol 32,HORECA,Fogo,2021-03-15
+C0429,Minimercado São Filipe,Retalho,Santiago,2021-04-02
+C0430,Loja Ponta do Sol 60,Retalho,Santiago,2022-10-24
+C0431,Minimercado Assomada 69,Retalho,Santiago,2021-02-21
+C0432,Quiosque Calheta 3,Retalho,São Vicente,2021-11-30
+C0433,Hotel Ponta do Sol,HORECA,Sal,2022-01-31
+C0434,Quiosque Santa Maria 19,Retalho,Boa Vista,2022-02-09
+C0435,Mercearia Santa Maria 69,Retalho,Santiago,2023-09-09
+C0436,Escola Sal Rei,Institucional,Santiago,2022-12-15
+C0437,Lar Monte Verde 19,Institucional,Santiago,2022-08-26
+C0438,Quiosque Santa Maria 62,Retalho,Santiago,2023-01-29
+C0439,Armazém Plateau,Grossista,Santiago,2022-06-12
+C0440,Loja Tabanka 13,Retalho,Santiago,2023-08-22
+C0441,Loja Tabanka 4,Retalho,Sal,2023-05-05
+C0442,Loja Atlântico 12,Retalho,Santo Antão,2023-06-06
+C0443,Câmara Municipal Espargos 95,Institucional,Sal,2022-10-01
+C0444,Pensão Cachupa 98,HORECA,Santiago,2021-04-30
+C0445,Escola Pedra Badejo,Institucional,Santiago,2023-12-20
+C0446,Armazém Coladeira 39,Grossista,Santiago,2021-09-13
+C0447,Quiosque Funaná,Retalho,São Vicente,2021-04-10
+C0448,Loja Batuque 72,Retalho,Santiago,2023-07-17
+C0449,Pastelaria Sal Rei 82,HORECA,Santo Antão,2022-03-19
+C0450,Pastelaria Praia,HORECA,Santo Antão,2023-11-18
+C0451,Câmara Municipal Sal Rei,Institucional,São Vicente,2022-09-06
+C0452,Comercial Assomada,Grossista,Boa Vista,2021-10-15
+C0453,Pastelaria Pedra Badejo 68,HORECA,Santiago,2022-04-11
+C0454,Minimercado Cachupa 47,Retalho,Fogo,2023-02-15
+C0455,Escola Tarrafal,Institucional,Santiago,2023-04-15
+C0456,Loja Sodade,Retalho,Santiago,2021-01-21
+C0457,Escola Cachupa,Institucional,Boa Vista,2021-03-23
+C0458,Minimercado Ribeira Grande 56,Retalho,Santiago,2022-01-04
+C0459,Pastelaria Cova,HORECA,Sal,2022-01-20
+C0460,Pensão Baía 86,HORECA,Santiago,2023-04-03
+C0461,Minimercado Tabanka 55,Retalho,São Vicente,2022-08-09
+C0462,Quiosque Ribeira Grande 89,Retalho,Fogo,2023-07-31
+C0463,Restaurante Calheta 6,HORECA,São Vicente,2023-01-16
+C0464,Bar Coladeira 60,HORECA,Santiago,2023-03-31
+C0465,Minimercado Plateau 36,Retalho,Santiago,2023-02-25
+C0466,Centro de Saúde Atlântico,Institucional,Santiago,2022-04-17
+C0467,Lar Sodade 67,Institucional,Santiago,2022-09-17
+C0468,Hotel São Filipe 2,HORECA,Santiago,2021-05-12
+C0469,Escola Cachupa 61,Institucional,São Vicente,2023-09-10
+C0470,Distribuidora Pedra Badejo,Grossista,São Vicente,2022-03-03
+C0471,Restaurante Coladeira,HORECA,São Vicente,2023-05-10
+C0472,Mercearia Chã 53,Retalho,Santiago,2023-08-10
+C0473,Loja Tarrafal 93,Retalho,Boa Vista,2021-07-20
+C0474,Loja Sal Rei,Retalho,Santo Antão,2021-04-30
+C0475,Quiosque Espargos 76,Retalho,Santiago,2022-08-19
+C0476,Comercial Tarrafal,Grossista,Sal,2022-07-25
+C0477,Loja Atlântico 90,Retalho,Sal,2021-05-19
